@@ -38,7 +38,7 @@ jobs:
       - name: Build and push image
         run: |
           OWNER=$(echo "${GITHUB_REPOSITORY_OWNER}" | tr '[:upper:]' '[:lower:]')
-          IMAGE="ghcr.io/${OWNER}/rules:${GITHUB_SHA}"
+          IMAGE="ghcr.io/${OWNER}/rules:${{ github.sha }}"
           docker build -t "${IMAGE}" app
           docker push "${IMAGE}"
           echo "IMAGE=${IMAGE}" >> "${GITHUB_ENV}"
