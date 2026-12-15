@@ -14,7 +14,7 @@ STU_ID = os.getenv("STU_ID", "230228")
 STU_VARIANT = os.getenv("STU_VARIANT", "10")
 PORT = int(os.getenv("PORT", "8090"))
 ALERT_THRESHOLD_C = float(os.getenv("ALERT_THRESHOLD_C", "60"))
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 POD_NAME = socket.gethostname()
 
 logging.basicConfig(
