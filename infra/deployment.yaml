@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
         - name: rules
-          image: ghcr.io/matew2005/rules:df448d95baff288cdf507bc1d05a71981d2c3df1
+          image: ghcr.io/matew2005/rules:6c2dfba8bd6005c9debc9369b4552424afa922f9
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
